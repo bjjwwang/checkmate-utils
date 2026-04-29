@@ -14,3 +14,10 @@ def test_mean_single():
 def test_mean_empty_raises():
     with pytest.raises(ValueError):
         mean([])
+
+
+from checkmate_utils.stats import count_inversions
+
+
+def test_count_inversions_sorted():
+    assert count_inversions([1, 2, 3, 4]) == 0
