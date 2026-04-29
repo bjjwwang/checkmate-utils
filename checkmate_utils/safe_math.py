@@ -7,3 +7,10 @@ def safe_modulo(a: int, b: int) -> int:
     if b == 0:
         raise ValueError("safe_modulo: divisor must be non-zero")
     return a % b
+
+
+def safe_divide(a, b):
+    """Divide a by b safely."""
+    if b == 0:
+        return None
+    return a / b
