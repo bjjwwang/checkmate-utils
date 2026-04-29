@@ -1,0 +1,13 @@
+[project]
+name = "checkmate-utils"
+version = "0.1.0"
+description = "Tiny utility helpers (demo target for HoarePrompt PR review)"
+requires-python = ">=3.9"
+authors = [{name = "bjjwwang"}]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["checkmate_utils*"]
